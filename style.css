@@ -1,0 +1,356 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+/* Utilitário de Layout */
+.vantagens-grid, .casas-grid, .casa-destaque-detalhes, .datas {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap; /* Garante que os itens se movam em telas menores */
+}
+
+/* Seções Principais */
+.vantagens-section, .casas-disponiveis, .casa-destaque-section {
+    padding: 40px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    background-color: #005cff; /* Tom de verde/azul para a pousada */
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.borda1{
+    border: 1px solid black;
+}
+
+.botao{
+    background-color: #f8f9fa; /* cor de fundo clara */
+    border: 1px solid #f8f9fa; /* borda igual ao fundo (quase invisível) */
+    color: #3c4043; /* cor do texto */
+    padding: 3px; /* espaçamento lateral interno */
+    height: 36px; /* altura fixa */
+    margin: 17px 4px; /* margens externas */
+    border: none; /* remove borda padrão */
+    cursor: pointer; /* cursor de mãozinha */
+    border-radius: 30px;
+    width: 400px;
+}
+
+.letras{
+    padding: 19px;
+    text-decoration: none;
+}
+
+.lupa{
+    width: 20px;
+    height: 20px;
+    padding-left: px;
+}
+
+.logo h1 {
+    font-size: 1.5em;
+    margin-bottom: 5px;
+}
+
+.logo h2 {
+    font-size: 0.9em;
+    font-weight: normal;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    padding: 5px 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.menu a:hover {
+    background-color: #006666;
+}
+
+/* Seção Hero/Destaque */
+.hero-section {
+    background-image: url('img/layout_Página_1_Imagem_0001.jpg'); /* Substitua por uma de suas imagens de ilhabela */
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.overlay {
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 80%;
+}
+
+/* Seção de Vantagens */
+.vantagens-section h3 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 30px;
+    color: #005cff;
+}
+
+.vantagens-grid {
+    justify-content: center;
+}
+
+.vantagem-item {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    flex: 1 1 200px; /* Flexbox: Cresce, Encolhe, Tamanho base de 200px */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.img{
+    width: 200px;
+    height: 200px;
+}
+
+.botao-principal {
+    display: block;
+    width: fit-content;
+    margin: 50px auto 0;
+    padding: 15px 30px;
+    background-color: #005cff;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: background-color 0.3s;
+}
+
+.botao-principal:hover {
+    background-color: #ff8c00;
+}
+
+/* Seção de Casas */
+.casas-disponiveis h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.casas-grid {
+    /* CSS Grid para controle mais rígido da grade de 3 colunas em desktop */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.casa-card {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.casa-card:hover {
+    transform: translateY(-5px);
+}
+
+.casa-imagem {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.casa-info {
+    padding: 15px;
+}
+
+.casa-info h3 {
+    font-size: 1.2em;
+    margin-bottom: 5px;
+    color: #008080;
+}
+
+.preco {
+    font-weight: bold;
+    color: #FFA500;
+    margin-top: 10px;
+}
+
+/* Seção de Casa em Destaque (Página 2) */
+
+.ajuste{
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+}
+.casa-destaque-section {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-top: 40px;
+}
+
+.casa-destaque-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.avaliacao {
+    text-align: right;
+}
+
+.top-ranking {
+    font-weight: bold;
+    color: green;
+}
+
+.casa-destaque-galeria {
+    /* Simulação de Galeria com Imagem Destaque */
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items: center;
+    height: 420px;
+    width: 580px; 
+    background-color: #eee;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    
+}
+
+.casaangra{
+    width: 560px;
+    height: 400px;
+    align-items: center;
+    padding: 10px;
+    border-radius: 30px;
+}
+
+.casa-destaque-detalhes {
+    align-items: flex-start;
+}
+
+.descricao {
+    flex: 2;
+    padding-right: 20px;
+}
+
+.descricao p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.reserva-box {
+    flex: 1;
+    min-width: 250px;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.preco-diaria {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #008080;
+    margin-bottom: 20px;
+}
+
+.datas {
+    justify-content: space-around;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.datas p {
+    margin: 0;
+    font-size: 0.9em;
+}
+
+.botao-reservar {
+    display: block;
+    padding: 15px;
+    background-color: #008080;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* Rodapé */
+.rodape {
+    background-color: #005cff;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+    margin-top: 40px;
+}
+
+.rodape p {
+    margin: 5px 0;
+}
+
+/* Media Query para Responsividade em Telas Pequenas (celulares)*/
+@media (max-width: 768px) {
+    .cabecalho {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .menu {
+        margin-top: 15px;
+    }
+
+    .menu a {
+        margin: 0 5px;
+        display: block;
+        margin-top: 10px;
+    }
+    
+    .casa-destaque-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .avaliacao {
+        text-align: left;
+        margin-top: 10px;
+    }
+    
+    .casa-destaque-detalhes {
+        flex-direction: column;
+    }
+    
+    .descricao {
+        padding-right: 0;
+        margin-bottom: 20px;
+    }
+}

@@ -1,0 +1,248 @@
+/* RESET E CONFIGURAÇÕES GERAIS */
+body {
+    font-family: 'Roboto', sans-serif; /* Usando Roboto como um substituto comum e limpo */
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff; /* Fundo branco como o Airbnb */
+    color: #222222; /* Texto escuro */
+}
+
+/* Cabeçalho */
+.cabecalho {
+    background-color: #005cff; /* Tom de verde/azul para a pousada */
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+/* --- GALERIA DE FOTOS --- */
+.photo-gallery {
+    display: grid;
+    /* Voltando a uma proporção mais próxima do original, mas ainda ajustável */
+    grid-template-columns: 3fr 2fr; /* Mantendo esta proporção para dar um pouco mais de espaço para as laterais se necessário */
+    gap: 8px;
+    padding: 40px;
+    margin-bottom: 40px;
+    overflow: hidden;
+}
+
+.main-photo img {
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+    object-fit: cover;
+    display: block;
+}
+
+.side-photos {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Duas colunas */
+    grid-template-rows: 1fr 1fr; /* Duas linhas */
+    gap: 8px;
+}
+
+.side-photos img {
+    width: 100%;
+    height: 100%; /* Volta a preencher a altura total da célula */
+    border-radius: 10px;
+    object-fit: cover; /* Garante que a imagem preencha a área sem distorcer, cortando se necessário */
+    display: block;
+}
+
+.reserva-box {
+    flex: 1;
+    min-width: 250px;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.preco-diaria {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #008080;
+    margin-bottom: 20px;
+}
+
+.datas {
+    justify-content: space-around;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.datas p {
+    margin: 0;
+    font-size: 0.9em;
+    flex-direction: row;
+}
+
+.botao-reservar {
+    display: block;
+    padding: 15px;
+    background-color: #008080;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+
+/* Ajuste específico para a foto com o botão 'Mostrar todas as fotos' */
+.photo-overlay-container {
+    position: relative;
+}
+
+.show-all-btn {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    background-color: #ffffff;
+    color: #222222;
+    border: 1px solid #222222;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.show-all-btn:hover {
+    background-color: #f7f7f7;
+}
+
+/* --- DETALHES E PREÇO (Layout Principal) --- */
+.details-and-price {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 24px;
+    padding: 40px;
+    align-items: flex-start; /* Alinha o conteúdo ao topo */
+}
+
+.listing-info {
+    flex-basis: 60%; /* Ocupa a maior parte do espaço */
+}
+
+.listing-info h2 {
+    font-size: 22px;
+    font-weight: 500;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.listing-info .details {
+    font-size: 16px;
+    color: #717171;
+    margin: 0;
+}
+
+/* --- CARD DE PREÇO (Simulação) --- */
+.price-card-placeholder {
+    flex-basis: 35%; /* Ocupa a parte menor do espaço */
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12); /* Sombra sutil como a do card de reserva */
+    position: relative; /* Para alinhamento de itens internos */
+}
+
+.tax-info {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 8px 0;
+    text-align: center;
+    background-color: #fff; /* Fundo branco do card */
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    font-size: 14px;
+    color: #717171;
+    border-bottom: 1px solid #dddddd;
+}
+
+.price-card-placeholder {
+    padding-top: 50px; /* Ajusta o padding para dar espaço ao texto de taxa */
+}
+
+.price-display {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 5px;
+}
+
+.price-display .price {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.price-display .nights {
+    font-size: 16px;
+    font-weight: 400;
+    color: #222222;
+    margin-bottom: 2px;
+}
+
+/* --- SEÇÃO DE DETALHES ADICIONAIS --- */
+.additional-info {
+    display: flex;
+    gap: 40px;
+    padding: 20px 0;
+}
+
+.amenity-highlight {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-right: 20px;
+    border-right: 1px solid #dddddd;
+}
+
+.amenity-highlight:last-child {
+    border-right: none;
+}
+
+.medal-icon {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.rating {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.review-count {
+    font-size: 16px;
+    font-weight: 500;
+    color: #717171;
+}
+
+.sub-text {
+    font-size: 14px;
+    color: #717171;
+    margin: 0;
+    line-height: 1.3;
+}
+
+/* Rodapé */
+.rodape {
+    background-color: #005cff;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+    margin-top: 40px;
+}
+
+.rodape p {
+    margin: 5px 0;
+}
